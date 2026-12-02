@@ -640,6 +640,14 @@ const truckingCompanies = [
         color: "#486AAE",
         news: [
             {
+                date: "2026-12-01",
+                title: "Tata Motors CV sales rise 18% to 42,028 units in November, exports jump 128%",
+                body: "Tata Motors reported an 18% year-on-year increase in commercial vehicle sales to 42,028 units in November 2026, compared with 35,539 units a year earlier. International business volumes surged 128% to 6,362 units, while domestic sales rose 9%. HCV truck sales grew 19%, even as passenger carrier volumes declined 8%.",
+                category: "launch",
+                tags: ["Tata","Motors","sales"],
+                url: "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-cv-sales-rise-18-to-42028-units-in-november-exports-jump-128/articleshow/136317427.cms"
+            },
+            {
                 date: "2026-11-26",
                 title: "Singur's 997 acres: Said Tata to Nano 20 years ago, will welcome Ashok Leyland now",
                 body: "Singur was where then West Bengal CM Buddhadeb Bhattacharya's ambitious industrialisation drive unravelled in 2006, forcing Tata Motors to abandon its Nano factory. Two decades later, CM Suvendu Adhikari is looking to turn the same 997 acres in Singur into an industrial hub, starting with an Ashok Leyland truck-manufacturing factory.",
