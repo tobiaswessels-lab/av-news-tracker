@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-02",
+                title: "You can now hail a robotaxi through Uber in Las Vegas",
+                body: "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+                category: "tech",
+                tags: ["hail","robotaxi","through"],
+                url: "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+            },
+            {
+                date: "2026-12-02",
+                title: "Waymo Taps AMD for Onboard Computing as Robotaxi Network Expands",
+                body: "Under a multiyear partnership, Waymo will use AMD's embedded processors, including x86 chips, for perception, planning and real-time vehicle control across its",
+                category: "partnership",
+                tags: ["Waymo","Taps","Onboard"],
+                url: "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands"
+            },
+            {
+                date: "2026-12-02",
+                title: "Automotive muscle, deployed: Waymo picks AMD x86 chips for its robotaxi brain, while Australia curbs its enthusiasm and waits at the kerb in the burbs and the CBD",
+                body: "The Alphabet-owned robotaxi leader has signed a multiyear deal for AMD's high-performance x86 embedded processors to run perception, planning and vehicle control inside the...",
+                category: "partnership",
+                tags: ["Automotive","muscle","deployed"],
+                url: "https://itwire.com/science-news/automotive/automotive-muscle-deployed-waymo-picks-amd-x86-chips-for-its-robotaxi-brain-while-australia-curbs-its-enthusiasm-and-waits-at-the-kerb-in-the-burbs-and-the-cbd"
+            },
+            {
                 date: "2026-11-27",
                 title: "Waymo Self-Driving Cars, History of Its Robotaxi Fleet",
                 body: "Waymo began as Google's secret Self-Driving Car project in 2008. Take a look at every vehicle that helped build its robotaxi fleet.",
