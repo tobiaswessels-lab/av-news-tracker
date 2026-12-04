@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-03",
+                title: "I tried two self-driving taxis. Here's what they're good for",
+                body: "Florida major cities served by Waymo and Robotaxi. Catch one in Miami, Tampa and Orlando, but not in Vero Beach, Port St Lucie, Stuart or Fort Pierce.",
+                category: "tech",
+                tags: ["tried","selfdriving","taxis"],
+                url: "https://www.tcpalm.com/story/opinion/columnists/laurence-reisman/2026/12/03/i-tried-two-self-driving-taxis-heres-what-theyre-good-for/93021328007/"
+            },
+            {
+                date: "2026-12-03",
+                title: "I tried two self-driving taxis. Here's what they're good for",
+                body: "Florida major cities served by Waymo and Robotaxi. Catch one in Miami, Tampa and Orlando, but not in Vero Beach, Port St Lucie, Stuart or Fort Pierce.",
+                category: "tech",
+                tags: ["tried","selfdriving","taxis"],
+                url: "https://www.heraldtribune.com/story/opinion/columnists/laurence-reisman/2026/12/03/i-tried-two-self-driving-taxis-heres-what-theyre-good-for/93021328007/"
+            },
+            {
+                date: "2026-12-02",
+                title: "Waymo is opening its robotaxi services to teens in 6 more cities",
+                body: "Teens can now hail Waymo robotaxis in eight cities total.",
+                category: "launch",
+                tags: ["Waymo","opening","robotaxi"],
+                url: "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+            },
+            {
                 date: "2026-12-02",
                 title: "You can now hail a robotaxi through Uber in Las Vegas",
                 body: "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
