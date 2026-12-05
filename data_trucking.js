@@ -305,6 +305,30 @@ const truckingCompanies = [
         color: "#C8102E",
         news: [
             {
+                date: "2026-12-04",
+                title: "Unifor welcomes project to build sleeper trucks at PACCAR's Sainte-Thérèse plant",
+                body: "SAINTE-THÉRÈSE, QC, Dec. 4, 2026 /CNW/ -- Unifor Quebec welcomes today's announcement of a project that will allow PACCAR's Sainte-Thérèse plant to",
+                category: "tech",
+                tags: ["Unifor","welcomes","project"],
+                url: "https://www.brantfordexpositor.ca/press-releases/pr-newswire/unifor-welcomes-project-to-build-sleeper-trucks-at-paccars-sainte-therese-plant/"
+            },
+            {
+                date: "2026-12-04",
+                title: "Unifor welcomes project to build sleeper trucks at PACCAR's Sainte-Thérèse plant",
+                body: "SAINTE-THÉRÈSE, QC, Dec. 4, 2026 /CNW/ -- Unifor Quebec welcomes today's announcement of a project that will allow PACCAR's Sainte-Thérèse plant to",
+                category: "tech",
+                tags: ["Unifor","welcomes","project"],
+                url: "https://www.nugget.ca/press-releases/pr-newswire/unifor-welcomes-project-to-build-sleeper-trucks-at-paccars-sainte-therese-plant/"
+            },
+            {
+                date: "2026-12-04",
+                title: "Unifor welcomes project to build sleeper trucks at PACCAR's Sainte-Thérèse plant",
+                body: "SAINTE-THÉRÈSE, QC, Dec. 4, 2026 /CNW/ -- Unifor Quebec welcomes today's announcement of a project that will allow PACCAR's Sainte-Thérèse plant to",
+                category: "tech",
+                tags: ["Unifor","welcomes","project"],
+                url: "https://lfpress.com/press-releases/pr-newswire/unifor-welcomes-project-to-build-sleeper-trucks-at-paccars-sainte-therese-plant/"
+            },
+            {
                 date: "2026-11-19",
                 title: "PACCAR recalls 6,185 trucks over radar braking fault",
                 body: "PACCAR is recalling 6,185 new Kenworth and Peterbilt trucks whose radar can trigger braking for slow left-lane traffic. Owner letters go out Jan. 10, 2027.",
