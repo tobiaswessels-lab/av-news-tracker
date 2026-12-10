@@ -210,6 +210,22 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-09",
+                title: "Waymo autonomous ride service expands farther into North Dallas",
+                body: "Waymo has expanded its autonomous ride service farther into North Dallas. That's in addition to Downtown Dallas, Bishop Arts, and other neighborhoods.",
+                category: "expansion",
+                tags: ["Waymo","autonomous","ride"],
+                url: "https://www.fox4news.com/news/waymo-autonomous-ride-service-expands-farther-north-dallas"
+            },
+            {
+                date: "2026-12-07",
+                title: "Toyota, Waymo to test driverless bZ4X fleet in Japan in 2027",
+                body: "TOYOTA Motor Corp. and Waymo are moving forward with their plans to bring fully autonomous vehicles to more markets, starting with the testing of a driverless Toyota bZ4X fleet in Japan in 2027.",
+                category: "launch",
+                tags: ["Toyota","Waymo","test"],
+                url: "https://www.manilatimes.net/2026/12/08/fast-times/toyota-waymo-to-test-driverless-bz4x-fleet-in-japan-in-2027/2484732"
+            },
+            {
                 date: "2026-12-03",
                 title: "I tried two self-driving taxis. Here's what they're good for",
                 body: "Florida major cities served by Waymo and Robotaxi. Catch one in Miami, Tampa and Orlando, but not in Vero Beach, Port St Lucie, Stuart or Fort Pierce.",
