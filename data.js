@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-12",
+                title: "With Waymo mapping its path, Mass. faces a policy-making challenge",
+                body: "AI-enabled innovations such as autonomous vehicles bring both promise and risk. Massachusetts should evaluate them carefully to maximize public benefit while minimizing harm.",
+                category: "tech",
+                tags: ["Waymo","mapping","path"],
+                url: "https://www.bostonglobe.com/2026/12/12/opinion/letters-waymo-autonomous-driving-mass-policy/"
+            },
+            {
+                date: "2026-12-11",
+                title: "Before your teen rides alone in a robotaxi, read the fine print",
+                body: "Waymo said this week that teenagers can now hail its driverless cars on their own in six more cities.",
+                category: "tech",
+                tags: ["Before","your","teen"],
+                url: "https://www.deseret.com/opinion/2026/12/11/opinion-before-your-13-year-old-rides-alone-in-a-robotaxi-read-the-fine-print/"
+            },
+            {
+                date: "2026-12-11",
+                title: "Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft",
+                body: "Wells Fargo downgrades Uber and Lyft, seeing Waymo and Tesla reach 13% of US rideshare volume by 2028, up from 2% in 2026.",
+                category: "tech",
+                tags: ["Wells","Fargo","flags"],
+                url: "https://seekingalpha.com/news/4681579-wells-fargo-flags-tesla-robotaxi-threat-downgrades-uber-and-lyft"
+            },
+            {
                 date: "2026-12-09",
                 title: "Waymo autonomous ride service expands farther into North Dallas",
                 body: "Waymo has expanded its autonomous ride service farther into North Dallas. That's in addition to Downtown Dallas, Bishop Arts, and other neighborhoods.",
