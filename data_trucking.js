@@ -305,6 +305,14 @@ const truckingCompanies = [
         color: "#C8102E",
         news: [
             {
+                date: "2026-12-15",
+                title: "Jasper man killed in early morning crash with tractor-trailer in Winston County",
+                body: "Rick Holiday, 48, of Jasper, died Monday after his Hyundai Tucson collided with a Kenworth tractor-trailer in Winston County at 5:40 a.m.",
+                category: "safety",
+                tags: ["Jasper","killed","early"],
+                url: "https://www.al.com/news/2026/12/jasper-man-killed-in-early-morning-crash-with-tractor-trailer-in-winston-county.html"
+            },
+            {
                 date: "2026-12-04",
                 title: "Unifor welcomes project to build sleeper trucks at PACCAR's Sainte-Thérèse plant",
                 body: "SAINTE-THÉRÈSE, QC, Dec. 4, 2026 /CNW/ -- Unifor Quebec welcomes today's announcement of a project that will allow PACCAR's Sainte-Thérèse plant to",
