@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-16",
+                title: "Uber snaps record 9-day slide as robotaxi pressure drags on the stock",
+                body: "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+                category: "tech",
+                tags: ["Uber","snaps","record"],
+                url: "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
+            },
+            {
+                date: "2026-12-16",
+                title: "Waymo says its robotaxis are much safer than L.A. drivers",
+                body: "The robotaxi company Waymo's latest safety data draw from 339 million autonomous miles driven in 11 cities, including 82 million miles in Los Angeles.",
+                category: "safety",
+                tags: ["Waymo","says","robotaxis"],
+                url: "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers"
+            },
+            {
+                date: "2026-12-16",
+                title: "With AI set to transform taxi services, drivers keep faith in human connection",
+                body: "Nihon Kotsu and Waymo have said they aim to launch Japan’s first fully autonomous commercial taxi service in Tokyo in 2027.",
+                category: "launch",
+                tags: ["transform","taxi","services"],
+                url: "https://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/"
+            },
+            {
                 date: "2026-12-12",
                 title: "With Waymo mapping its path, Mass. faces a policy-making challenge",
                 body: "AI-enabled innovations such as autonomous vehicles bring both promise and risk. Massachusetts should evaluate them carefully to maximize public benefit while minimizing harm.",
