@@ -305,6 +305,14 @@ const truckingCompanies = [
         color: "#C8102E",
         news: [
             {
+                date: "2026-12-16",
+                title: "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
+                body: "Dana will own 51% of a joint venture with PACCAR to build axles and drivelines for Kenworth and Peterbilt trucks in Escobedo, Mexico, starting mid-2027.",
+                category: "partnership",
+                tags: ["Dana","PACCAR","form"],
+                url: "https://www.freightwaves.com/news/dana-paccar-axle-joint-venture"
+            },
+            {
                 date: "2026-12-15",
                 title: "Jasper man killed in early morning crash with tractor-trailer in Winston County",
                 body: "Rick Holiday, 48, of Jasper, died Monday after his Hyundai Tucson collided with a Kenworth tractor-trailer in Winston County at 5:40 a.m.",
