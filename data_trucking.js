@@ -680,6 +680,14 @@ const truckingCompanies = [
         color: "#486AAE",
         news: [
             {
+                date: "2026-12-22",
+                title: "MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight",
+                body: "MoRTH overhauls bus-body rules, increasing OEM oversight, upgrading safety, and tying accreditation to vehicle registration.",
+                category: "safety",
+                tags: ["MoRTH","overhauls","busbody"],
+                url: "https://www.thehindubusinessline.com/companies/morth-overhauls-bus-body-rules-tata-motors-ashok-leyland-gain-greater-oversight/article71835271.ece"
+            },
+            {
                 date: "2026-12-01",
                 title: "Tata Motors CV sales rise 18% to 42,028 units in November, exports jump 128%",
                 body: "Tata Motors reported an 18% year-on-year increase in commercial vehicle sales to 42,028 units in November 2026, compared with 35,539 units a year earlier. International business volumes surged 128% to 6,362 units, while domestic sales rose 9%. HCV truck sales grew 19%, even as passenger carrier volumes declined 8%.",

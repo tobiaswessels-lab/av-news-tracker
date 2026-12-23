@@ -210,6 +210,14 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-22",
+                title: "Waymo says it tripled its footprint in 2026.",
+                body: "In a year-end recap published today, the Alphabet-owned company revealed its robotaxi fleet has topped 7,000 vehicles, now serving riders across 15 US cities — up from just five at the start of the year — with international expansion underway. Weekly volume has surged to roughly 925,000 rides, fueled by newer, roomier vehicles. Unmentioned is all the pushback from big holdouts like New York, Chicago, and DC.\n[Link: From 5 cities to 15: How Waymo scaled in 2026 | https://waymo.com/blog/2026/12/20",
+                category: "launch",
+                tags: ["Waymo","says","tripled"],
+                url: "https://www.theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-in-2026"
+            },
+            {
                 date: "2026-12-16",
                 title: "Uber snaps record 9-day slide as robotaxi pressure drags on the stock",
                 body: "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
