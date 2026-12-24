@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-23",
+                title: "California Weighs $2.5M Waymo Fine Over Transporting Minors",
+                body: "State regulators say Waymo has run afoul of rules prohibiting robotaxi trips for unaccompanied riders under 18.",
+                category: "regulation",
+                tags: ["California","Weighs","Waymo"],
+                url: "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/"
+            },
+            {
+                date: "2026-12-23",
+                title: "California proposes $2.5 million penalty on Waymo over transporting minors",
+                body: "SAN FRANCISCO, Dec 22 (Reuters) - ⁠A unit of California's Public Utilities Commission proposed on Tuesday a $2.5 million penalty on ⁠Alphabet's robotaxi unit Waymo, accusing it of violating rules on transporting minors in ‌its autonomous vehicles.",
+                category: "tech",
+                tags: ["California","proposes","million"],
+                url: "https://www.thestar.com.my/tech/tech-news/2026/12/23/california-proposes-25-million-penalty-on-waymo-over-transporting-minors"
+            },
+            {
+                date: "2026-12-23",
+                title: "California proposes $2.5 million penalty on Waymo over transporting minors",
+                body: "A unit of California's Public Utilities Commission proposed on Tuesday a $2.5 million penalty on Alphabet's robotaxi unit Waymo, accusing it of violating rules on transporting minors in its autonomous vehicles.",
+                category: "tech",
+                tags: ["California","proposes","million"],
+                url: "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms"
+            },
+            {
                 date: "2026-12-22",
                 title: "Waymo says it tripled its footprint in 2026.",
                 body: "In a year-end recap published today, the Alphabet-owned company revealed its robotaxi fleet has topped 7,000 vehicles, now serving riders across 15 US cities — up from just five at the start of the year — with international expansion underway. Weekly volume has surged to roughly 925,000 rides, fueled by newer, roomier vehicles. Unmentioned is all the pushback from big holdouts like New York, Chicago, and DC.\n[Link: From 5 cities to 15: How Waymo scaled in 2026 | https://waymo.com/blog/2026/12/20",
