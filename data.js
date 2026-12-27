@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-26",
+                title: "Waymo wants to come to Illinois, but a bill stalled. What's next?",
+                body: "Commercial robotaxi service is available in more than a dozen U.S. metropolitan areas, but Illinois is still grappling with what it would look like to allow self-driving cars on its roads.",
+                category: "launch",
+                tags: ["Waymo","wants","come"],
+                url: "https://www.chicagotribune.com/2026/12/26/waymo-bill-illinois/"
+            },
+            {
+                date: "2026-12-25",
+                title: "Bay Area thieves using Waymo robotaxis to flee brazen crimes",
+                body: "For the second time this year, San Francisco police are investigating a robbery in which a self-driving Waymo robotaxi was used as the getaway vehicle.",
+                category: "funding",
+                tags: ["Area","thieves","using"],
+                url: "https://nypost.com/2026/12/25/us-news/bay-area-thieves-using-waymo-robotaxis-to-flee-brazen-crimes/"
+            },
+            {
+                date: "2026-12-25",
+                title: "Waymo was upstaged by Tesla's Cybercab in 2026",
+                body: "Waymo continued to make inroads as the robotaxi market leader in the US, but its progress was overshadowed by a shiny golden car: Tesla Cybercab.",
+                category: "tech",
+                tags: ["Waymo","upstaged","Teslas"],
+                url: "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12"
+            },
+            {
                 date: "2026-12-23",
                 title: "California Weighs $2.5M Waymo Fine Over Transporting Minors",
                 body: "State regulators say Waymo has run afoul of rules prohibiting robotaxi trips for unaccompanied riders under 18.",
