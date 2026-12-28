@@ -210,6 +210,14 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-27",
+                title: "Waymo expansion sparks fears from Uber and taxi drivers over jobs",
+                body: "Waymo's robotaxi expansion across 15 cities has Uber drivers like Emily Williams fearing for their livelihoods, as rideshare and taxi drivers worry about a driverless future.",
+                category: "tech",
+                tags: ["Waymo","expansion","sparks"],
+                url: "https://www.foxnews.com/politics/existential-threat-huge-bonus-high-stakes-battle-intensifies-controls-future-transit"
+            },
+            {
                 date: "2026-12-26",
                 title: "Waymo wants to come to Illinois, but a bill stalled. What's next?",
                 body: "Commercial robotaxi service is available in more than a dozen U.S. metropolitan areas, but Illinois is still grappling with what it would look like to allow self-driving cars on its roads.",
