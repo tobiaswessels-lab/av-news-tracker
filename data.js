@@ -210,6 +210,30 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-28",
+                title: "PennDOT gives green light to fully self-driving cars in select municipalities",
+                body: "PennDOT Secretary Mike Carroll announced Monday that autonomous vehicle maker Waymo has met the minimum standards for certification under state law.",
+                category: "partnership",
+                tags: ["PennDOT","gives","green"],
+                url: "https://www.pennlive.com/news/2026/12/penndot-gives-green-light-to-fully-self-driving-cars-in-select-municipalities.html"
+            },
+            {
+                date: "2026-12-28",
+                title: "Waymo wins PennDot clearance to operate fully autonomous vehicles in Philadelphia",
+                body: "PennDot certification means the company has proved that its cars, including the AI-based guidance technology, are safe to travel on public roads in the state.",
+                category: "regulation",
+                tags: ["Waymo","wins","PennDot"],
+                url: "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html"
+            },
+            {
+                date: "2026-12-28",
+                title: "Nearly 30 driverless Waymo cars line up outside Miami woman's home at 2 am; Google apologises, clarifies: People were depending on Waymo to…",
+                body: "Google-owned Waymo has apologized after a group of its autonomous cars suddenly appeared on a Miami-Dade County street.",
+                category: "tech",
+                tags: ["Nearly","driverless","Waymo"],
+                url: "https://timesofindia.indiatimes.com/technology/tech-news/nearly-30-driverless-waymo-cars-line-up-outside-miami-womans-home-at-2-am-google-apologises-clarifies-people-were-depending-on-waymo-to/articleshow/137111839.cms"
+            },
+            {
                 date: "2026-12-27",
                 title: "Waymo expansion sparks fears from Uber and taxi drivers over jobs",
                 body: "Waymo's robotaxi expansion across 15 cities has Uber drivers like Emily Williams fearing for their livelihoods, as rideshare and taxi drivers worry about a driverless future.",
