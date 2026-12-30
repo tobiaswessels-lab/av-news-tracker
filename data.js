@@ -210,6 +210,22 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2026-12-29",
+                title: "Waymo snares 1st of 2 state approvals to operate in Allegheny County",
+                body: "The Pennsylvania Department of Transportation this week gave autonomous rideshare company Waymo the green light to operate in Allegheny County. The agency’s OK, which it said came “after months of detailed review and discussion with Waymo,” marks the first approval for driverless operations in the commonwealth. Waymo already has been",
+                category: "regulation",
+                tags: ["Waymo","snares","state"],
+                url: "https://triblive.com/business/waymo-snares-1st-of-2-state-approvals-to-operate-in-allegheny-county/"
+            },
+            {
+                date: "2026-12-29",
+                title: "Regional: Waymo Pauses Service Amid Storms",
+                body: "Waymo autonomous vehicle company temporarily paused its ride-hailing service across the Bay Area Tuesday morning as stormy weather hits the region.",
+                category: "tech",
+                tags: ["Regional","Waymo","Pauses"],
+                url: "https://www.sfgate.com/news/bayarea/article/regional-waymo-pauses-service-amid-storms-22601649.php"
+            },
+            {
                 date: "2026-12-28",
                 title: "PennDOT gives green light to fully self-driving cars in select municipalities",
                 body: "PennDOT Secretary Mike Carroll announced Monday that autonomous vehicle maker Waymo has met the minimum standards for certification under state law.",
