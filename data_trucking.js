@@ -305,6 +305,14 @@ const truckingCompanies = [
         color: "#C8102E",
         news: [
             {
+                date: "2026-12-29",
+                title: "Two Hurt In SUV And Logging Truck Crash On Highway 10",
+                body: "Two hurt in Highway 10 logging truck crash in Morrison County: an SUV and a Peterbilt collided at 1st Street Monday at noon.",
+                category: "safety",
+                tags: ["Hurt","Logging","Truck"],
+                url: "https://kdhlradio.com/ixp/67/p/morrison-county-crash-injures-two/"
+            },
+            {
                 date: "2026-12-16",
                 title: "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
                 body: "Dana will own 51% of a joint venture with PACCAR to build axles and drivelines for Kenworth and Peterbilt trucks in Escobedo, Mexico, starting mid-2027.",
