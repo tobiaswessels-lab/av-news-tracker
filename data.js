@@ -210,6 +210,14 @@ const companies = [
         color: "#4285F4",
         news: [
             {
+                date: "2027-01-01",
+                title: "Khan is holding up London’s robotaxi revolution",
+                body: "Waymo’s driverless cars operate in 15 US cities, yet in London vehicle tests remain stuck after a year",
+                category: "tech",
+                tags: ["Khan","holding","Londons"],
+                url: "https://www.telegraph.co.uk/business/2027/01/01/lord-khan-is-holding-up-londons-driverless-car-revolution/"
+            },
+            {
                 date: "2026-12-29",
                 title: "Waymo snares 1st of 2 state approvals to operate in Allegheny County",
                 body: "The Pennsylvania Department of Transportation this week gave autonomous rideshare company Waymo the green light to operate in Allegheny County. The agency’s OK, which it said came “after months of detailed review and discussion with Waymo,” marks the first approval for driverless operations in the commonwealth. Waymo already has been",
